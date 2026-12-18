@@ -9,7 +9,7 @@ Mesurer la ponctualité réelle du réseau STM par ligne, station et heure de po
 
 - **GTFS statique STM** (horaires planifiés, trajets, arrêts) — portail Données Montréal, recherche `GTFS` + tag `STM` :
   <https://donnees.montreal.ca/dataset/?_organization_limit=0&license_id=cc-by&_res_format_limit=0&_groups_limit=0&res_format=GTFS&tags=STM>
-- **GTFS-realtime STM** (positions des bus) — même portail, à ajouter en semaine 3 pour comparer planifié vs réel.
+- **GTFS-realtime STM** (positions des bus) — même portail, à ajouter ultérieurement pour comparer planifié vs réel.
 - Fichiers GTFS standard utilisés : `stops.txt`, `routes.txt`, `trips.txt`, `stop_times.txt`, `calendar.txt`, `calendar_dates.txt`.
 
 ## Architecture medallion
@@ -48,16 +48,4 @@ lakehouse-stm/
     └── modele_donnees.md        # à rédiger en semaine 3 (schéma étoile + règles SCD2)
 ```
 
-## Jalons (alignés sur le plan de certification)
-
-| Semaine | Jalon |
-|---|---|
-| Semaine 2 (14–20 déc.) | Bronze fonctionnel : GTFS ingéré avec Auto Loader, tables Delta créées. |
-| Semaine 3 (21–27 déc.) | Silver + gold : SCD2 sur `dim_ligne`, premières mesures de ponctualité. |
-| Semaine 4 (28 déc.–3 janv.) | Job Lakeflow orchestré + alerte d'échec, code versionné sur GitHub. |
-| Avant le 22 déc. | Repo public avec README, notebooks et rapport Power BI — à mettre sur le CV avant les fêtes. |
-
-## Ce qu'un recruteur y verra
-
-Un pipeline medallion complet de bout en bout, de la vraie SCD2, de l'orchestration et des tests de qualité — exactement les lacunes comblées avec les forces (PySpark, medallion, SCD2, Power BI). Et un sujet montréalais qui parle aux employeurs d'ici.
 

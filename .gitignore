@@ -2,7 +2,7 @@ __pycache__/
 *.pyc
 .DS_Store
 *.parquet
-*.csv
+data/*.txt
 landing/
 _checkpoints/
 .env
