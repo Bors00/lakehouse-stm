@@ -81,7 +81,6 @@ l'offre est la plus dense et celles où elle présente des lacunes ?
 - Indicateurs reproductibles d'un chargement à l'autre.
 - Tableau de bord permettant de comparer la fréquence planifiée par ligne, par station et par
   plage horaire.
-- Projet terminé avant le 22 décembre 2026.
 
 ## 9. Contraintes et risques
 
