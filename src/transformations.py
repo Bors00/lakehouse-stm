@@ -1,5 +1,6 @@
-from pyspark.sql.functions import col, row_number, split
 from pyspark.sql import Window
+from pyspark.sql.functions import col, row_number, split
+
 
 def clean_data(df, cols, table_id):
     df = df.withColumns({name: col(name).cast(dtype) for name, dtype in cols.items()})
